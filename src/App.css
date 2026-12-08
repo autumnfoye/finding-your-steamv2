@@ -1,9 +1,50 @@
-/* HOME PAGE - STEAM */
-
-.steamsection {
-  border: 4px solid black;
-  padding: 20px;
+/* ALL PAGES - NAV BAR */
+.nav {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0,1fr));
+  gap: 2px;
+  padding: 10px;
+  border: 2px solid rgb(109, 152, 186);
+  background: rgb(109, 152, 186, 0.85);
+  font-family: Garamond;
 }
+
+#homenav {
+  padding: 10px;
+  text-decoration: none;
+  font-size: 17px;
+  color: black;
+}
+
+#aboutnav {
+  padding: 10px;
+  text-decoration: none;
+  font-size: 17px;
+  color: black;
+}
+
+#testnav {
+  text-decoration: none;
+  font-size: 17px;
+  color: black;
+}
+
+#pleaswork{
+  width: 300px;
+  height: 200px;
+}
+/* HOME PAGE */
+
+/* #homepage { doesnt work
+  background: green;
+} */
+
+/* HERO */
+/* .herodiv {
+  border: 2px solid;
+} */
+
+/* STEAM DEFITION */
 
 /* #steamheader {
   display: flex; 
@@ -11,48 +52,82 @@
   align-items: center;
 } */
 
+/* .steamsection {
+  border: 2px solid;
+  padding: 10px;
+  font-family: Garamond;
+} */
+
+#littleinfo2 {
+  font-size: 17px;
+}
+
 .steamcard {
   display: grid;
   grid-template-columns: repeat(5, minmax(0,1fr));
   gap: 12px;
+  font-family: Garamond;
 }
 
 .science {
-  border: 3px solid;
+  border: 2px solid rgb(74, 255, 126, 0.8);
   border-radius: 5px;
+  background: rgb(74, 255, 126, 0.7);
   padding: 10px;
   margin: 3px;
+  text-align: center;
 }
 
 .tech {
-  border: 3px solid;
+  border: 2px solid rgb(89, 168, 247, 0.3);
   border-radius: 5px;
+  background: rgb(89, 168, 247, 0.4);
   padding: 10px;
   margin: 3px;
+  text-align: center;
 }
 
 .engineer {
-  border: 3px solid;
+  border: 2px solid rgb(250, 244, 62, 0.8);
   border-radius: 5px;
+  background: rgb(250, 244, 62, 0.6);
   padding: 10px;
   margin: 3px;
+  text-align: center;
 }
 
 .art {
-  border: 3px solid;
+  border: 2px solid rgb(235, 21, 50, 0.3);
   border-radius: 5px;
+  background: rgb(235, 21, 50, 0.4);
   padding: 10px;
   margin: 3px;
+  text-align: center;
 }
 
 .math {
-  border: 3px solid;
+  border: 2px solid rgb(86, 36, 224, 0.3);
   border-radius: 5px;
+  background: rgb(86, 36, 224, 0.3);
   padding: 10px;
   margin: 3px;
+  text-align: center;
 }
 
+/* SURVEY LINK */
 
+.linktos {
+  text-align: center;
+}
+
+#buttonslink {
+  padding: 20px;
+  text-decoration: none;
+  font-size: 12px;
+  color: black;
+}
+
+/* ABOUT PAGE */
 
 
 

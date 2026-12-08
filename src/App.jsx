@@ -1,7 +1,8 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { useState } from 'react'
 import Home from './pages/home/HomePage'
-import Test from './pages/test/TestPage';
+import About from './pages/about/AboutPage';
+import Test from './pages/test/TestPage'
 import './App.css'
 
 function App() {
@@ -11,6 +12,7 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/home" element={<Home />} />
+        <Route path="/about" element={<About />} />
         <Route path="/test" element={<Test />} />
         {/* <Route path="/about" element={<About />} /> */}
       </Routes>

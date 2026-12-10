@@ -4,8 +4,8 @@
   grid-template-columns: repeat(6, minmax(0,1fr));
   gap: 2px;
   padding: 10px;
-  border: 2px solid rgb(109, 152, 186);
-  background: rgb(109, 152, 186, 0.85);
+  border: 2px solid rgb(88, 84, 129, 0.7);
+  background: rgb(88, 84, 129, 0.7);
   font-family: Garamond;
 }
 
@@ -17,6 +17,13 @@
 }
 
 #aboutnav {
+  padding: 10px;
+  text-decoration: none;
+  font-size: 17px;
+  color: black;
+}
+
+#surveynav{
   padding: 10px;
   text-decoration: none;
   font-size: 17px;
@@ -40,9 +47,23 @@
 } */
 
 /* HERO */
-/* .herodiv {
-  border: 2px solid;
-} */
+.herodiv {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero-text{
+  flex: 1;
+}
+
+.slideshow-container {
+  max-width: 100%;
+  height: auto;
+  width: 300px;
+}
+
+
 
 /* STEAM DEFITION */
 
@@ -128,7 +149,10 @@
 }
 
 /* ABOUT PAGE */
-
+ 
+.creator-card{
+  text-align: center;
+ }
 
 
 

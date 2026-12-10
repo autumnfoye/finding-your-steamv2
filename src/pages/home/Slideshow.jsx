@@ -30,6 +30,8 @@ export default function Slideshow() {
       <img 
         src={images[currentIndex]} 
         alt={`Slide ${currentIndex + 1}`} 
+        width="350px"
+        height="250px"
         className="slide-image" 
       />
       <button className="nav-btn next" onClick={nextSlide}>&#10095;</button>
